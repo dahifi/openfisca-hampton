@@ -1,0 +1,21 @@
+description: >
+  Hampton solid waste user fee — discounted rate for recycling households, per week.
+  Collected monthly as part of water bill.
+metadata:
+  unit: USD/week
+  reference:
+    - title: Hampton FAQ — Solid Waste User Fee
+      href: https://www.hampton.gov/FAQ.aspx?QID=208
+values:
+  # July 2019 — $7.25/week recycling discount rate (per city FAQ)
+  2019-07-01:
+    value: 7.25
+  # FY24 applied similar proportional increase to standard (+$1.53); assume $8.78
+  2023-07-01:
+    value: 8.78
+  2024-07-01:
+    value: 8.78
+  2025-07-01:
+    value: 8.78
+  2026-07-01:
+    value: 8.78

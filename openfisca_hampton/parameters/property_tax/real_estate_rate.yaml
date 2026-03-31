@@ -1,0 +1,21 @@
+description: Real estate tax rate in dollars per $100 of assessed value
+metadata:
+  unit: /dollar
+  reference:
+    - title: Hampton FY26 Approved Budget — Tax & Fee Schedule
+      href: https://www.hampton.gov/DocumentCenter/View/50212/Tab-5---Tax-and-Fee-Schedule-PDF
+values:
+  # Historical and current rates (per $100 assessed value)
+  2022-07-01:
+    value: 1.24
+  2023-07-01:
+    value: 1.20
+  2024-07-01:
+    value: 1.18
+  2025-07-01:
+    value: 1.14
+  # FY27 proposed — City Manager April 2026 recommendation
+  # NOTE: Update when FY27 CM recommended budget is released ~April 15, 2026
+  # Placeholder: no further reduction indicated yet; carry forward at 1.14
+  2026-07-01:
+    value: 1.14

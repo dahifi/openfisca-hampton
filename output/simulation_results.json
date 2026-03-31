@@ -1,0 +1,237 @@
+{
+  "Low income (30% AMI / ~$25K)": {
+    "FY25 (current)": {
+      "property_tax": 1769.9998779296875,
+      "wastewater_fee": 521.2799682617188,
+      "stormwater_fee": 141.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1418.800048828125,
+      "total_burden": 3188.7998046875,
+      "fee_pct_income": 5.675200462341309
+    },
+    "FY26 (approved)": {
+      "property_tax": 1710.0,
+      "wastewater_fee": 718.5599365234375,
+      "stormwater_fee": 153.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1628.079833984375,
+      "total_burden": 3338.079833984375,
+      "fee_pct_income": 6.512319087982178
+    },
+    "FY27 (projected)": {
+      "property_tax": 1710.0,
+      "wastewater_fee": 736.5599365234375,
+      "stormwater_fee": 165.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1658.079833984375,
+      "total_burden": 3368.079833984375,
+      "fee_pct_income": 6.63231897354126
+    },
+    "FY28 (projected)": {
+      "property_tax": 1710.0,
+      "wastewater_fee": 754.5599365234375,
+      "stormwater_fee": 177.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1688.079833984375,
+      "total_burden": 3398.079833984375,
+      "fee_pct_income": 6.752319812774658
+    },
+    "FY30 (projected)": {
+      "property_tax": 1710.0,
+      "wastewater_fee": 790.5599365234375,
+      "stormwater_fee": 201.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1748.079833984375,
+      "total_burden": 3458.079833984375,
+      "fee_pct_income": 6.992319107055664
+    }
+  },
+  "Moderate income (50% AMI / ~$42K)": {
+    "FY25 (current)": {
+      "property_tax": 2478.0,
+      "wastewater_fee": 521.2799682617188,
+      "stormwater_fee": 141.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1418.800048828125,
+      "total_burden": 3896.800048828125,
+      "fee_pct_income": 3.3780953884124756
+    },
+    "FY26 (approved)": {
+      "property_tax": 2394.0,
+      "wastewater_fee": 718.5599365234375,
+      "stormwater_fee": 153.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1628.079833984375,
+      "total_burden": 4022.079833984375,
+      "fee_pct_income": 3.876380681991577
+    },
+    "FY27 (projected)": {
+      "property_tax": 2394.0,
+      "wastewater_fee": 736.5599365234375,
+      "stormwater_fee": 165.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1658.079833984375,
+      "total_burden": 4052.079833984375,
+      "fee_pct_income": 3.9478089809417725
+    },
+    "FY28 (projected)": {
+      "property_tax": 2394.0,
+      "wastewater_fee": 754.5599365234375,
+      "stormwater_fee": 177.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1688.079833984375,
+      "total_burden": 4082.079833984375,
+      "fee_pct_income": 4.019237518310547
+    },
+    "FY30 (projected)": {
+      "property_tax": 2394.0,
+      "wastewater_fee": 790.5599365234375,
+      "stormwater_fee": 201.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1748.079833984375,
+      "total_burden": 4142.080078125,
+      "fee_pct_income": 4.162094593048096
+    }
+  },
+  "Median (Hampton ~$60K)": {
+    "FY25 (current)": {
+      "property_tax": 3421.999755859375,
+      "wastewater_fee": 521.2799682617188,
+      "stormwater_fee": 141.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1418.800048828125,
+      "total_burden": 4840.7998046875,
+      "fee_pct_income": 2.364666700363159
+    },
+    "FY26 (approved)": {
+      "property_tax": 3306.0,
+      "wastewater_fee": 718.5599365234375,
+      "stormwater_fee": 153.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1628.079833984375,
+      "total_burden": 4934.080078125,
+      "fee_pct_income": 2.7134664058685303
+    },
+    "FY27 (projected)": {
+      "property_tax": 3306.0,
+      "wastewater_fee": 736.5599365234375,
+      "stormwater_fee": 165.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1658.079833984375,
+      "total_burden": 4964.080078125,
+      "fee_pct_income": 2.7634663581848145
+    },
+    "FY28 (projected)": {
+      "property_tax": 3306.0,
+      "wastewater_fee": 754.5599365234375,
+      "stormwater_fee": 177.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1688.079833984375,
+      "total_burden": 4994.080078125,
+      "fee_pct_income": 2.8134665489196777
+    },
+    "FY30 (projected)": {
+      "property_tax": 3306.0,
+      "wastewater_fee": 790.5599365234375,
+      "stormwater_fee": 201.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1748.079833984375,
+      "total_burden": 5054.080078125,
+      "fee_pct_income": 2.913466453552246
+    }
+  },
+  "Middle income (~$80K)": {
+    "FY25 (current)": {
+      "property_tax": 4484.0,
+      "wastewater_fee": 521.2799682617188,
+      "stormwater_fee": 141.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1418.800048828125,
+      "total_burden": 5902.7998046875,
+      "fee_pct_income": 1.7735000848770142
+    },
+    "FY26 (approved)": {
+      "property_tax": 4332.0,
+      "wastewater_fee": 718.5599365234375,
+      "stormwater_fee": 153.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1628.079833984375,
+      "total_burden": 5960.080078125,
+      "fee_pct_income": 2.035099744796753
+    },
+    "FY27 (projected)": {
+      "property_tax": 4332.0,
+      "wastewater_fee": 736.5599365234375,
+      "stormwater_fee": 165.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1658.079833984375,
+      "total_burden": 5990.080078125,
+      "fee_pct_income": 2.0725996494293213
+    },
+    "FY28 (projected)": {
+      "property_tax": 4332.0,
+      "wastewater_fee": 754.5599365234375,
+      "stormwater_fee": 177.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1688.079833984375,
+      "total_burden": 6020.080078125,
+      "fee_pct_income": 2.1100997924804688
+    },
+    "FY30 (projected)": {
+      "property_tax": 4332.0,
+      "wastewater_fee": 790.5599365234375,
+      "stormwater_fee": 201.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1748.079833984375,
+      "total_burden": 6080.080078125,
+      "fee_pct_income": 2.1850998401641846
+    }
+  },
+  "Upper middle (~$120K)": {
+    "FY25 (current)": {
+      "property_tax": 5899.99951171875,
+      "wastewater_fee": 521.2799682617188,
+      "stormwater_fee": 141.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1418.800048828125,
+      "total_burden": 7318.7998046875,
+      "fee_pct_income": 1.1823333501815796
+    },
+    "FY26 (approved)": {
+      "property_tax": 5700.0,
+      "wastewater_fee": 718.5599365234375,
+      "stormwater_fee": 153.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1628.079833984375,
+      "total_burden": 7328.080078125,
+      "fee_pct_income": 1.3567332029342651
+    },
+    "FY27 (projected)": {
+      "property_tax": 5700.0,
+      "wastewater_fee": 736.5599365234375,
+      "stormwater_fee": 165.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1658.079833984375,
+      "total_burden": 7358.080078125,
+      "fee_pct_income": 1.3817331790924072
+    },
+    "FY28 (projected)": {
+      "property_tax": 5700.0,
+      "wastewater_fee": 754.5599365234375,
+      "stormwater_fee": 177.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1688.079833984375,
+      "total_burden": 7388.080078125,
+      "fee_pct_income": 1.4067332744598389
+    },
+    "FY30 (projected)": {
+      "property_tax": 5700.0,
+      "wastewater_fee": 790.5599365234375,
+      "stormwater_fee": 201.95999145507812,
+      "solid_waste_fee": 755.5599975585938,
+      "total_fees": 1748.079833984375,
+      "total_burden": 7448.080078125,
+      "fee_pct_income": 1.456733226776123
+    }
+  }
+}

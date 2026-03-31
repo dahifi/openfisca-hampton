@@ -1,0 +1,38 @@
+description: >
+  Hampton stormwater fee per Equivalent Residential Unit (ERU) per month.
+  One ERU = 2,429 sq ft of impervious surface (average single-family lot).
+  Most residential properties = 1 ERU. Fee collected via property tax bill annually.
+metadata:
+  unit: USD/month
+  reference:
+    - title: Hampton Stormwater Fees page
+      href: https://www.hampton.gov/2227/Stormwater-fees
+    - title: Hampton FY26 Budget in Brief — $12.83/mo per ERU effective July 1 2025
+      href: https://www.hampton.gov/DocumentCenter/View/49539/FY26-Budget-in-Brief-PDF
+    - title: WHRO — stormwater +$1/mo/year through at least 2031
+      href: https://www.whro.org/local-government/2025-05-15/what-to-know-about-hamptons-2026-budget
+values:
+  # Base: $11.83/mo established FY25
+  2020-01-01:
+    value: 10.83
+  2023-07-01:
+    value: 11.83
+  # FY25: $11.83/mo (=$141.96/year)
+  2024-07-01:
+    value: 11.83
+  # FY26: +$1.00 → $12.83/mo (=$153.96/year) — confirmed
+  2025-07-01:
+    value: 12.83
+  # FY27 through FY31: +$1.00/mo each year per council-approved schedule
+  2026-07-01:
+    value: 13.83
+  2027-07-01:
+    value: 14.83
+  2028-07-01:
+    value: 15.83
+  2029-07-01:
+    value: 16.83
+  2030-07-01:
+    value: 17.83
+  2031-07-01:
+    value: 18.83

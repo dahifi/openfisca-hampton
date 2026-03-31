@@ -1,0 +1,20 @@
+description: Hampton City sewer DEQ regulatory surcharge, dollars per hundred cubic feet (CCF)
+metadata:
+  unit: USD/CCF
+  reference:
+    - title: Hampton Public Works — Sewer User Fee FAQ
+      href: https://www.hampton.gov/faq.aspx?TID=75
+    - title: Hampton DEQ Consent Order wastewater infrastructure
+      href: https://www.hampton.gov/DocumentCenter/Home/View/809
+values:
+  # Regulatory surcharge as stated in city FAQ: $4.79/CCF
+  2020-01-01:
+    value: 4.79
+  2024-07-01:
+    value: 4.79
+  # FY26 surcharge component — the total $2.74/CCF FY26 increase spread between 
+  # maintenance and regulatory (exact split not yet published; carried forward)
+  2025-07-01:
+    value: 4.79
+  2026-07-01:
+    value: 4.79

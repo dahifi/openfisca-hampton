@@ -1,0 +1,30 @@
+description: Hampton City sewer system maintenance fee, dollars per hundred cubic feet (CCF)
+metadata:
+  unit: USD/CCF
+  reference:
+    - title: Hampton Public Works — Sewer User Fee FAQ
+      href: https://www.hampton.gov/faq.aspx?TID=75
+    - title: WHRO — Hampton 2026 Budget
+      href: https://www.whro.org/local-government/2025-05-15/what-to-know-about-hamptons-2026-budget
+values:
+  # Base fee: $2.45/CCF established by FY24 budget; assume stable prior
+  2020-01-01:
+    value: 2.45
+  2024-07-01:
+    value: 2.45
+  # FY26: +$2.74/CCF increase voted May 2025, effective July 1 2025
+  2025-07-01:
+    value: 5.19
+  # FY27: +$1.50/mo annualized ≈ ~$0.25/CCF estimated at 6 CCF/mo typical usage
+  # Per WHRO: "$1.50 per year" increase through 2030 — note: this is ~$1.50/mo per year
+  # Using $0.25/CCF increment (based on 6 CCF avg household use)
+  2026-07-01:
+    value: 5.44
+  2027-07-01:
+    value: 5.69
+  2028-07-01:
+    value: 5.94
+  2029-07-01:
+    value: 6.19
+  2030-07-01:
+    value: 6.44

@@ -1,0 +1,27 @@
+description: >
+  Hampton solid waste user fee — standard (non-recycling) rate per week.
+  Collected monthly as part of water bill.
+metadata:
+  unit: USD/week
+  reference:
+    - title: Hampton FAQ — Solid Waste User Fee
+      href: https://www.hampton.gov/FAQ.aspx?QID=208
+    - title: Daily Press — Hampton FY24 budget increased solid waste fee by $1.53/week
+      href: https://www.dailypress.com/2024/05/09/hampton-adopts-643-million-budget-boosting-employee-pay-adding-speed-cameras-and-increasing-waste-fees/
+values:
+  # Base established: $13.00/week July 2019 (per city FAQ)
+  2019-07-01:
+    value: 13.00
+  2024-01-01:
+    value: 14.53
+  # FY24 (July 2023) +$1.53/week
+  2023-07-01:
+    value: 14.53
+  # FY25 / FY26 — no increase flagged in budget coverage
+  2024-07-01:
+    value: 14.53
+  2025-07-01:
+    value: 14.53
+  # FY27 — no increase yet proposed; update April 2026
+  2026-07-01:
+    value: 14.53
